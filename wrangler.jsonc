@@ -1,0 +1,16 @@
+// Static landing page for Lexcalli, served by a Worker with no Worker code.
+// Deployed by .github/workflows/deploy.yml; see README.md.
+{
+  "name": "lexcalli-site",
+  "compatibility_date": "2026-12-01",
+  // Served only on the custom domain: Cloudflare creates the DNS record and
+  // certificate for lexcalli.gitrus.dev (the gitrus.dev zone is on Cloudflare).
+  "routes": [{ "pattern": "lexcalli.gitrus.dev", "custom_domain": true }],
+  "workers_dev": false,
+  "preview_urls": false,
+  "assets": {
+    "directory": "./public",
+    // Unknown paths get public/404.html with status 404.
+    "not_found_handling": "404-page"
+  }
+}

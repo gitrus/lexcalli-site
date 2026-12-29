@@ -1,0 +1,141 @@
+:root {
+  color-scheme: light dark;
+  /* Paper and PaperGroupedBackground from the app's asset catalog;
+     the accent is the blue of the app icon. */
+  --paper: #f9f9f3;
+  --surface: #f0f0ea;
+  --text: #1c1d1f;
+  --muted: #5d6066;
+  --border: #e2e2da;
+  --accent: #005cf2;
+  --sans: -apple-system, BlinkMacSystemFont, system-ui, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --serif: ui-serif, "New York", "Iowan Old Style", Georgia, "Times New Roman", serif;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --paper: #181a1d;
+    --surface: #222428;
+    --text: #ececea;
+    --muted: #a3a6ad;
+    --border: #2f3237;
+    --accent: #7aa8ff;
+  }
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: var(--paper);
+  color: var(--text);
+  font: 17px/1.55 var(--sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+main {
+  flex: 1;
+  width: 100%;
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 72px 24px 48px;
+}
+
+a {
+  color: var(--accent);
+  text-underline-offset: 3px;
+}
+
+h1,
+h2 {
+  font-family: var(--serif);
+  font-weight: 700;
+  letter-spacing: -0.01em;
+}
+
+.hero {
+  max-width: 620px;
+  margin: 0 auto 64px;
+  text-align: center;
+}
+
+.icon {
+  display: block;
+  margin: 0 auto 28px;
+  border-radius: 22.5%;
+  box-shadow: 0 12px 32px rgb(0 60 160 / 18%), 0 2px 6px rgb(0 0 0 / 8%);
+}
+
+h1 {
+  margin: 0 0 12px;
+  font-size: clamp(2.6rem, 7vw, 3.6rem);
+  line-height: 1.05;
+}
+
+.tagline {
+  margin: 0 0 20px;
+  font-size: 1.2rem;
+  color: var(--muted);
+}
+
+.status {
+  display: inline-block;
+  margin: 0;
+  padding: 6px 14px;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  background: var(--surface);
+  font-size: 0.9rem;
+  color: var(--muted);
+}
+
+.features {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(210px, 100%), 1fr));
+  gap: 16px;
+}
+
+.features article {
+  padding: 22px 22px 20px;
+  border: 1px solid var(--border);
+  border-radius: 18px;
+  background: var(--surface);
+}
+
+.features h2 {
+  margin: 0 0 8px;
+  font-size: 1.25rem;
+  color: var(--accent);
+}
+
+.features p {
+  margin: 0;
+  font-size: 0.97rem;
+  color: var(--muted);
+}
+
+code {
+  font: 0.9em ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+}
+
+footer {
+  padding: 28px 24px 36px;
+  text-align: center;
+  font-size: 0.9rem;
+  color: var(--muted);
+}
+
+footer p {
+  margin: 0;
+}
+
+.not-found {
+  max-width: 520px;
+  margin: 10vh auto 0;
+  text-align: center;
+}
