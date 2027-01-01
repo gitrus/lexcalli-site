@@ -3,7 +3,7 @@
 Landing page for [Lexcalli](https://github.com/gitrus/lexcalli), an iPhone app
 for learning vocabulary, collocations and expressions with spaced repetition.
 
-Plain HTML and CSS in `public/`, with no build step and no JavaScript. It is
+Static HTML and CSS in `public/`, with a small JavaScript flashcard demo and no build step. It is
 served by a Cloudflare Worker (`lexcalli-site`) that has static assets only
 and no Worker code.
 
