@@ -42,8 +42,10 @@ check() {
 }
 
 run_checks() {
-  check / 200 "<h1>Lexcalli</h1>"
+  check / 200 "<title>Lexcalli: learn words in context</title>"
   check /style.css 200 "--accent"
+  check /demo.js 200 "showAnswer"
+  check /mountains.svg 200 "<svg"
   check /icon.png 200 "PNG"
   check /this-page-does-not-exist 404 "Page not found"
   # _headers configures Cloudflare and must not be served itself.

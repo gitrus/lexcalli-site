@@ -6,8 +6,8 @@
   <title>Lexcalli: learn words in context</title>
   <meta name="description" content="Lexcalli is an iPhone app for learning vocabulary, collocations and expressions with spaced repetition and interactive practice.">
   <meta name="color-scheme" content="light dark">
-  <meta name="theme-color" content="#F9F9F3" media="(prefers-color-scheme: light)">
-  <meta name="theme-color" content="#181A1D" media="(prefers-color-scheme: dark)">
+  <meta name="theme-color" content="#F0F0EA" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
   <link rel="canonical" href="https://lexcalli.gitrus.dev/">
   <link rel="icon" href="/favicon.png" type="image/png">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
@@ -18,36 +18,62 @@
   <link rel="stylesheet" href="/style.css">
 </head>
 <body>
+  <header>
+    <div class="brand"><img src="/icon.png" width="44" height="44" alt=""><span>Lex<b>call</b><span>i</span></span></div>
+    <a href="https://github.com/gitrus/lexcalli">View on GitHub
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg>
+    </a>
+  </header>
   <main>
-    <header class="hero">
-      <img class="icon" src="/icon.png" width="144" height="144" alt="Lexcalli app icon">
-      <h1>Lexcalli</h1>
-      <p class="tagline">Learn words in context: vocabulary, collocations and expressions, with spaced repetition and interactive practice.</p>
-      <p class="status">In development for iPhone</p>
-    </header>
+    <div class="hero">
+      <div class="intro">
+        <h1>Learn words<br><em>in context.</em></h1>
+        <p>Remember new words and expressions with flashcards, spaced repetition, and short practice sessions.</p>
+        <div class="status">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5.5" y="1.5" width="13" height="21" rx="3"/><path d="M10 4h4m-3 16h2"/></svg>
+          In development for iPhone
+        </div>
+      </div>
+      <section class="demo" aria-label="Sample flashcards">
+        <div class="stack">
+          <div class="card">
+            <img src="/mountains.svg" alt="" width="420" height="180">
+            <div class="content" aria-live="polite" aria-atomic="true">
+              <h2>wander</h2>
+              <p class="phonetic">/ˈwɒn.dər/ · verb</p>
+              <p class="example">“We like to <strong>wander</strong> through the hills before sunset.”</p>
+              <p class="meaning">To walk around without a particular destination.</p>
+            </div>
+            <button class="reveal" hidden>Show answer</button>
+          </div>
+        </div>
+        <div class="controls" hidden>
+          <button aria-label="Previous card"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m14 6-6 6 6 6"/></svg></button>
+          <span>1 / 3</span>
+          <button aria-label="Next card"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m10 6 6 6-6 6"/></svg></button>
+        </div>
+      </section>
+    </div>
 
     <section class="features" aria-label="Features">
       <article>
-        <h2>Decks</h2>
-        <p>Starter lessons on first launch and word lists with audio, transcription and images. Bring your own vocabulary by importing Anki <code>.apkg</code> decks from Files.</p>
+        <svg viewBox="0 0 32 32" aria-hidden="true"><rect x="3" y="13" width="26" height="16" rx="4"/><path d="M5 9h22M8 5h16"/></svg>
+        <h2>Make a deck your own</h2>
+        <p>Start with a built-in lesson or import the text from your Anki decks.</p>
       </article>
       <article>
-        <h2>Flashcards</h2>
-        <p>Reveal the answer, then rate it: Again, Hard, Good or Easy. Reviews are scheduled with FSRS-6, a modern spaced-repetition algorithm.</p>
+        <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M4 13a12 12 0 1 1 1 10M4 5v8h8M16 9v8l5 3"/></svg>
+        <h2>Review at the right time</h2>
+        <p>Rate each flashcard from Again to Easy. Lexcalli schedules your next review.</p>
       </article>
       <article>
-        <h2>Mixed practice</h2>
-        <p>Each word comes with its own exercise: a flashcard, writing, pick-one or match pairs. You get feedback after every answer.</p>
-      </article>
-      <article>
-        <h2>Calm design</h2>
-        <p>Warm paper surfaces with Liquid Glass controls, in light and dark mode.</p>
+        <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M4 8h3c8 0 9 16 18 16h4m-5-5 5 5-5 5M4 24h3c3 0 5-2 7-5m5-7c2-3 4-4 6-4h4m-5-5 5 5-5 5"/></svg>
+        <h2>Mix up your practice</h2>
+        <p>Write an answer, pick the right word, or match pairs. Get feedback as you go.</p>
       </article>
     </section>
   </main>
-
-  <footer>
-    <p><a href="https://github.com/gitrus/lexcalli">Source on GitHub</a> · <a href="https://pages.gitrus.dev/">gitrus pages</a></p>
-  </footer>
+  <footer>Lexcalli <a href="https://pages.gitrus.dev/">gitrus pages</a></footer>
+  <script src="/demo.js"></script>
 </body>
 </html>
